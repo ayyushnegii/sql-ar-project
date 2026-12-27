@@ -1,0 +1,23 @@
+customer_id,name,region,credit_limit
+1,Harbor Fresh Foods,North,15000.00
+2,Summit Office Supply,West,12000.00
+3,Bluebird Cafe Group,South,8000.00
+4,Ironwood Hardware,East,10000.00
+5,Lakeside Pharmacy,North,9000.00
+6,Vertex Digital Studio,West,18000.00
+7,Greenline Landscaping,South,7000.00
+8,Redwood Auto Parts,East,14000.00
+9,Sunrise Bakery,North,5000.00
+10,Metro Medical Clinic,West,20000.00
+11,Palmetto Print Shop,South,6000.00
+12,Northstar Logistics,East,16000.00
+13,Willow Event Rentals,North,8000.00
+14,Coastline Seafood,South,11000.00
+15,Copper Kettle Diner,West,5000.00
+16,BrightPath Tutoring,East,4000.00
+17,Oak & Olive Market,North,13000.00
+18,Desert Bloom Spa,West,6000.00
+19,Stonebridge Legal,East,15000.00
+20,Riverbend HVAC,South,10000.00
+21,Pinecrest Pet Care,North,4500.00
+22,Golden Gate Florist,South,3500.00
